@@ -1,0 +1,11 @@
+discord.py==2.3.2
+tortoise-orm==0.20.0
+aerich==0.7.2
+asyncpg==0.27.0
+razorpay==1.4.1
+quart==0.19.3
+Flask==3.0.3
+python-dotenv==1.0.0
+Pillow==10.0.0
+dateparser
+dotenv
